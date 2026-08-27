@@ -1,0 +1,26 @@
+<speak version="1.0"
+       xmlns="http://www.w3.org/2001/10/synthesis"
+       xmlns:mstts="https://www.w3.org/2001/mstts"
+       xml:lang="en-GB">
+  <voice name="en-GB-RyanNeural">
+    <mstts:express-as style="chat" styledegree="0.7">
+      <prosody rate="-2%">
+        Great conversations create opportunities.
+        <break time="900ms"/>
+        But without the right follow-up, momentum quickly disappears.
+        <break time="700ms"/>
+        Nudge turns the LinkedIn conversations you choose into a focused follow-up desk — right inside Chrome.
+        <break time="650ms"/>
+        Save a conversation with one click, and see exactly what needs your attention today.
+        <break time="650ms"/>
+        Set the next date. <break time="180ms"/> Add a note. <break time="180ms"/> Then organise every relationship with statuses, tags and heat.
+        <break time="650ms"/>
+        When it’s time to act, search your list and jump straight back into the conversation.
+        <break time="650ms"/>
+        Everything stays local in your browser. <break time="180ms"/> And message text is never stored.
+        <break time="500ms"/>
+        Nudge. <break time="160ms"/> Never miss the next step.
+      </prosody>
+    </mstts:express-as>
+  </voice>
+</speak>

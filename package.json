@@ -1,0 +1,49 @@
+{
+  "name": "nudge-linkedin-follow-up",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "copy:static": "node scripts/copy-static.mjs",
+    "build:sidepanel": "vite build --config vite.sidepanel.config.ts",
+    "build:content": "vite build --config vite.content.config.ts",
+    "build:background": "vite build --config vite.background.config.ts",
+    "verify:package": "node scripts/verify-package.mjs",
+    "build": "npm run clean && npm run build:sidepanel && npm run build:content && npm run build:background && npm run copy:static && npm run verify:package",
+    "verify:store-assets": "node scripts/verify-store-assets.mjs",
+    "verify": "npm run format:check && npm run typecheck && npm run lint && npm test && npm run verify:store-assets && npm run build",
+    "package:store": "npm run verify && node scripts/package-store.mjs",
+    "dev": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@testing-library/react": "16.3.2",
+    "@eslint/js": "10.0.1",
+    "@types/chrome": "0.2.6",
+    "@types/node": "26.2.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vitejs/plugin-react": "6.0.5",
+    "eslint": "10.8.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.11.0",
+    "jsdom": "29.1.1",
+    "prettier": "3.9.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.67.0",
+    "vite": "8.2.1",
+    "vitest": "4.1.10"
+  }
+}

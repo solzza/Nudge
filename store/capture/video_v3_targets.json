@@ -1,0 +1,22 @@
+{
+  "coordinate_space": {
+    "width": 420,
+    "height": 800
+  },
+  "targets": {
+    "today_tab": { "box": [18, 82, 74, 63], "radius": 11 },
+    "new_contact": { "box": [17, 335, 386, 149], "radius": 10 },
+    "overdue_row": { "box": [27, 438, 181, 35], "radius": 6 },
+    "followup_presets": { "box": [35, 507, 309, 38], "radius": 8 },
+    "followup_date": { "box": [35, 552, 360, 39], "radius": 7 },
+    "note_text": { "box": [35, 487, 350, 68], "radius": 7 },
+    "note_save": { "box": [338, 563, 48, 31], "radius": 7 },
+    "status_select": { "box": [27, 402, 289, 35], "radius": 6 },
+    "tags_button": { "box": [153, 373, 18, 18], "radius": 9 },
+    "tags_editor": { "box": [27, 397, 366, 128], "radius": 8 },
+    "heat_button": { "box": [319, 402, 74, 35], "radius": 17 },
+    "heat_choices": { "box": [35, 471, 350, 111], "radius": 8 },
+    "search_field": { "box": [13, 232, 394, 49], "radius": 8 },
+    "chat_button": { "box": [337, 345, 30, 30], "radius": 6 }
+  }
+}

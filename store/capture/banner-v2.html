@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nudge Marquee Banner</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #061329;
+      }
+      .banner {
+        position: relative;
+        width: 1400px;
+        height: 560px;
+        overflow: hidden;
+        color: #fff;
+        background: #061329;
+        font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      .background {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+      .shade {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 25% 48%, rgba(10, 28, 59, 0.34), transparent 38%),
+          linear-gradient(90deg, rgba(3, 12, 29, 0.99) 0%, rgba(3, 13, 31, 0.97) 35%, rgba(3, 13, 31, 0.62) 50%, rgba(3, 13, 31, 0.12) 70%, rgba(3, 13, 31, 0.02) 100%);
+      }
+      .brand {
+        position: absolute;
+        top: 96px;
+        left: 82px;
+        display: flex;
+        align-items: center;
+        gap: 32px;
+      }
+      .brand img {
+        width: 218px;
+        height: 218px;
+        border-radius: 61px;
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.58), 0 0 60px rgba(255, 128, 24, 0.11);
+      }
+      .brand-copy { padding-top: 3px; }
+      .name {
+        font-size: 84px;
+        font-weight: 900;
+        line-height: 0.92;
+        letter-spacing: -0.06em;
+        text-shadow: 0 6px 22px rgba(0, 0, 0, 0.30);
+      }
+      .name span { color: #ffd21c; }
+      .eyebrow {
+        margin: 20px 0 0;
+        color: #ffd21c;
+        font-size: 16px;
+        font-weight: 850;
+        line-height: 1;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      h1 {
+        position: absolute;
+        top: 350px;
+        left: 332px;
+        width: 570px;
+        margin: 0;
+        font-size: 57px;
+        font-weight: 540;
+        line-height: 0.98;
+        letter-spacing: -0.047em;
+        text-shadow: 0 7px 24px rgba(0, 0, 0, 0.32);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="banner">
+      <img class="background" src="/store/assets/v2/source/store-preview-functional-background.png" alt="" />
+      <div class="shade"></div>
+      <section>
+        <div class="brand">
+          <img src="/public/icons/nudge-logo.png" alt="" />
+          <div class="brand-copy">
+            <div class="name">Nudge<span>.</span></div>
+            <p class="eyebrow">Your follow-up desk</p>
+          </div>
+        </div>
+        <h1>Never miss the next step.</h1>
+      </section>
+    </main>
+  </body>
+</html>
